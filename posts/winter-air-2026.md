@@ -12,7 +12,7 @@ draft: false
 
 In recent years, somewhere around the end of October, people in Jammu & Kashmir (well, the north belt in general) start talking about the air. Someone posts the AQI in a group chat, it shows up on Twitter, Instagram reels start popping up (which is a good thing), and for a few weeks it's all anyone complains about. Then the weather turns, and by March nobody mentions it.
 
-Our sensors were running well before the talk started this year, and between 10 September and 24 October, neither Jammu nor Srinagar had a single day the US EPA would call "Good".
+Our sensors were running well before the talk started this year, and between 10 September and 24 October, neither [Jammu](https://breatheoss.app/zone/jammu_city) nor [Srinagar](https://breatheoss.app/zone/srinagar) had a single day the US EPA would call "Good".
 
 ## What we're actually measuring
 
@@ -97,7 +97,7 @@ One caveat about January. Our first sensor in Jammu went up on 16 January, and i
 
 ## Last winter
 
-Our records for the whole network start in January, but one sensor goes back further. Kanipora, on the edge of Srinagar, went up on 4 October 2025, and until July it was the only sensor we had in the city. Here is every month it has recorded.
+Our records for the whole network start in January, but one sensor goes back further. [Kanipora](https://breatheoss.app/zone/kanipora), on the edge of Srinagar, went up on 4 October 2025, and until July it was the only sensor we had in the city. Here is every month it has recorded.
 
 <div class="chart" data-src="/data/winter-air-2026/kanipora-year.json"></div>
 
