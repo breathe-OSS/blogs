@@ -188,7 +188,7 @@ Official portals pull from CAAQMS stations. Independent networks, including Brea
 
 If official monitoring stations are expensive, sparse and frequently offline, with roughly 40% of CPCB's listed stations inactive at a given snapshot [1], the obvious question is why we do not simply deploy cheaper sensors everywhere.
 
-That is the premise behind community and open-source networks. Instead of a multi-lakh reference station, you deploy compact optical sensors that use laser scattering to estimate particulate matter concentrations in real time. They are inexpensive enough to place in neighbourhoods, campuses and smaller cities like Jammu, Srinagar and Leh that would otherwise have little or no continuous monitoring at all.
+That is the premise behind community and open-source networks. Instead of a multi-lakh reference station, you deploy compact optical sensors that use laser scattering to estimate particulate matter concentrations in real time. They are inexpensive enough to place in neighbourhoods, campuses and smaller cities like [Jammu](https://breatheoss.app/zone/jammu_city), [Srinagar](https://breatheoss.app/zone/srinagar) and [Leh](https://breatheoss.app/zone/zero-waste-ladakh) that would otherwise have little or no continuous monitoring at all.
 
 ### What they actually measure
 
